@@ -2,7 +2,7 @@
 
 Aplikasi web sederhana untuk mengelola koperasi sekolah: stok barang, kasir pembelian, pemindahan stok, dan laporan keuangan. Dibuat sebagai tugas mata kuliah **[aplikasi komputer manajemen]** dengan bantuan AI.
 
-- **Pengembang:** [Mmuhammad Nazzar] ([2530109045])
+- **Pengembang:** [Muhammad Nazzar] ([2530109045])
 - **Dosen pengampu:** [Kukuh Rokhman Hidayat, M.Pd]
 - **Demo online:** [https://nanizar1709-cell.github.io/kopdes-reall/]
 
